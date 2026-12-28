@@ -45,6 +45,7 @@ private:
         QPushButton    *configure;
         NetLinkOptions *net;
         int             cfgChanged = 0;
+        int wanted;
     };
 
     void updateSocket(int s);
